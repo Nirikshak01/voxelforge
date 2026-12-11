@@ -9,7 +9,16 @@ Built for **Burn The Chat — the OpenUI Buildathon**.
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![Three.js](https://img.shields.io/badge/Three.js-r187-000000?logo=three.js&logoColor=white)](https://threejs.org)
 
-![VOXELFORGE — generative 3D voxel studio](public/assets/demo.png)
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="public/assets/demo.png" alt="Neo-Kyoto Shrine voxel build"><br><sub><b>Neo-Kyoto Shrine</b> · 1,855 voxels</sub></td>
+    <td width="50%" align="center"><img src="public/assets/hi.png" alt="Hi Text Monument voxel build"><br><sub><b>Hi Text Monument</b> · 2,757 voxels</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="public/assets/house.png" alt="Floating Bonsai Citadel voxel build"><br><sub><b>Floating Bonsai Citadel</b> · 1,970 voxels</sub></td>
+    <td width="50%" align="center"><img src="public/assets/game.png" alt="Classic Mac voxel build"><br><sub><b>Classic Mac</b> · 2,754 voxels</sub></td>
+  </tr>
+</table>
 
 **VOXELFORGE** is a generative 3D voxel CAD and toybox. Instead of dumping verbose JSON arrays into a chat window, it streams compact **OpenUI Lang 3D** primitives directly into a 60 FPS Three.js `InstancedMesh` engine — building multi-material voxel sculptures live, block by block.
 
@@ -158,7 +167,7 @@ Voxel(0, 7, 0, gold)
 ├── server.ts                 # Express server: static hosting, AI relay, server-side Gemini
 ├── index.html
 ├── public/
-│   └── assets/demo.png       # README demo image
+│   └── assets/               # README gallery (demo, hi, house, game)
 └── src/
     ├── lang/
     │   ├── openuiParser.ts   # Fault-tolerant streaming parser, geometry expansion, token savings
