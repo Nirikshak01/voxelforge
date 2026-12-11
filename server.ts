@@ -4,9 +4,9 @@ import net from 'node:net';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import express from 'express';
+import type { GeminiChatMessage } from './src/server/geminiService.ts';
 import {
   DEFAULT_GEMINI_MODEL,
-  GeminiChatMessage,
   buildGeminiConfig,
   createServerGeminiClient,
   extractSystemAndContents,
