@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="obsidian"] {
+  --vf-bg: #0d0d0f;
+  --vf-surface: #141418;
+  --vf-surface-elevated: #1c1c22;
+  --vf-surface-translucent: rgba(20, 20, 24, 0.92);
+  --vf-border: rgba(255, 255, 255, 0.09);
+  --vf-border-strong: rgba(255, 255, 255, 0.16);
+  --vf-text: #f4f4f6;
+  --vf-text-muted: #9898a6;
+  --vf-text-subtle: #666674;
+  --vf-accent: #ff3b30;
+  --vf-accent-hover: #ff5147;
+  --vf-accent-soft: rgba(255, 59, 48, 0.14);
+  --vf-accent-text: #ffffff;
+  --vf-code-bg: #101014;
+  --vf-code-cmd: #ff6b61;
+  --vf-code-num: #7dd3fc;
+  --vf-code-str: #fde68a;
+  --vf-code-mat: #c4b5fd;
+  --vf-code-comment: #5c5c6e;
+  --vf-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="daylight"] {
+  --vf-bg: #f7f7f5;
+  --vf-surface: #ffffff;
+  --vf-surface-elevated: #efefeb;
+  --vf-surface-translucent: rgba(255, 255, 255, 0.94);
+  --vf-border: rgba(20, 20, 24, 0.1);
+  --vf-border-strong: rgba(20, 20, 24, 0.18);
+  --vf-text: #16161a;
+  --vf-text-muted: #585864;
+  --vf-text-subtle: #888894;
+  --vf-accent: #e03a2f;
+  --vf-accent-hover: #c92d22;
+  --vf-accent-soft: rgba(224, 58, 47, 0.11);
+  --vf-accent-text: #ffffff;
+  --vf-code-bg: #f4f4f0;
+  --vf-code-cmd: #c82b20;
+  --vf-code-num: #0369a1;
+  --vf-code-str: #a16207;
+  --vf-code-mat: #6d28d9;
+  --vf-code-comment: #8c8c96;
+  --vf-shadow: 0 10px 28px rgba(15, 15, 20, 0.08);
+}
+
+[data-theme="blueprint"] {
+  --vf-bg: #0a1628;
+  --vf-surface: #0f1f38;
+  --vf-surface-elevated: #162b4a;
+  --vf-surface-translucent: rgba(15, 31, 56, 0.93);
+  --vf-border: rgba(56, 189, 248, 0.18);
+  --vf-border-strong: rgba(56, 189, 248, 0.34);
+  --vf-text: #e8f5ff;
+  --vf-text-muted: #8ab4d8;
+  --vf-text-subtle: #547da3;
+  --vf-accent: #00d2ff;
+  --vf-accent-hover: #38e0ff;
+  --vf-accent-soft: rgba(0, 210, 255, 0.14);
+  --vf-accent-text: #061426;
+  --vf-code-bg: #081324;
+  --vf-code-cmd: #38e0ff;
+  --vf-code-num: #7dd3fc;
+  --vf-code-str: #fde047;
+  --vf-code-mat: #a5f3fc;
+  --vf-code-comment: #4d7298;
+  --vf-shadow: 0 12px 32px rgba(3, 10, 22, 0.55);
+}
+
+[data-theme="sunset"] {
+  --vf-bg: #181115;
+  --vf-surface: #22181e;
+  --vf-surface-elevated: #2e2028;
+  --vf-surface-translucent: rgba(34, 24, 30, 0.93);
+  --vf-border: rgba(255, 204, 178, 0.12);
+  --vf-border-strong: rgba(255, 204, 178, 0.24);
+  --vf-text: #fbf1ea;
+  --vf-text-muted: #bda39a;
+  --vf-text-subtle: #846a64;
+  --vf-accent: #f97316;
+  --vf-accent-hover: #fb923c;
+  --vf-accent-soft: rgba(249, 115, 22, 0.16);
+  --vf-accent-text: #ffffff;
+  --vf-code-bg: #140d11;
+  --vf-code-cmd: #fb923c;
+  --vf-code-num: #fdba74;
+  --vf-code-str: #fef08a;
+  --vf-code-mat: #f0abfc;
+  --vf-code-comment: #765a55;
+  --vf-shadow: 0 12px 32px rgba(10, 4, 8, 0.5);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--vf-bg);
+  color: var(--vf-text);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-display {
+  font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Crisp custom scrollbars for Code Panel & Modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vf-border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vf-text-subtle);
+}
+
+/* Range slider styling */
+input[type="range"].vf-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--vf-border-strong);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+input[type="range"].vf-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--vf-accent);
+  border: 2px solid var(--vf-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+input[type="range"].vf-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--vf-accent);
+  border: 2px solid var(--vf-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
